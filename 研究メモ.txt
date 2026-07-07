@@ -1,0 +1,23 @@
+開発環境
+・vite
+フロント
+・react
+バックエンド、データベース
+・supabase
+
+デザイン？
+tailwind css
+
+App.jsx（javascript)基本ここ
+
+
+GSM_makuhari　データベース　パスワード
+
+trrmwfeqnbgnbnxbhuuf
+
+sb_publishable_4sjGa3hSD0xAjJmfO9cHFw_Yjr4oWn3
+
+乗りたい場所、地図
+
+
+https://customer-project-swart.vercel.app　　　先輩の
