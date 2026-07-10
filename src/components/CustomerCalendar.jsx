@@ -188,7 +188,7 @@ function CustomerCalendar() {
       
       {/* ヘッダー */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '15px' }}>
-        <h2 style={{ fontSize: '20px', margin: 0 }}>📅 ボランティア予約画面</h2>
+        <h2 style={{ fontSize: '20px', margin: 0 }}>📅 予約画面</h2>
         <div style={{ fontSize: '14px', display: 'flex', gap: '15px', alignItems: 'center' }}>
           {/* 管理者画面へのリンクを左側に配置 */}
           <span 
